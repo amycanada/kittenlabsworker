@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "kittenlabsworker",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6dea57e7-4910-488a-9691-97cdbc958b0f",
+			"database_name": "kittenlabsdb"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
